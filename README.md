@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FoolishMind Official Homepage
 
-## Getting Started
+> **풀리시 마인드 (FoolishMind)** 공식 웹사이트 저장소입니다.  
+> 🔗 [foolishmind.dev](https://foolishmind.dev)
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📌 About FoolishMind
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+풀리시 마인드는 일상에 가치를 더하는 모바일/웹 프로덕트와 하드웨어 연동(IoT/Bluetooth) 앱을 기획 및 개발합니다.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 주요 프로젝트
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+#### 🚀 프로덕트 (Products)
 
-## Learn More
+- **[HabitFund](https://apps.apple.com/app/habit-fund/id6740895553)** — 습관과 루틴을 형성하고 가치를 쌓아가는 자기계발 앱
+- **[WeNeed.Dance](https://weneed.dance)** — 글로벌/로컬 댄스 이벤트 플랫폼 서비스
 
-To learn more about Next.js, take a look at the following resources:
+#### 🪄 응원봉 (Bluetooth Light Stick Apps)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+블루투스(BLE) 통신을 기반으로 콘서트 및 경기장 현장의 응원봉을 제어하는 모바일 애플리케이션 개발
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **하이라이트**: [Highlight Light Stick](https://apps.apple.com/app/highlight-light-stick/id1623935223)
+- **임영웅**: [임영웅 응원봉](https://apps.apple.com/app/임영웅-응원봉/id1620771450)
+- **폴킴**: [Paul Kim Light](https://apps.apple.com/app/paul-kim-light/id6450698392)
+- **에이티즈**: [Ateez Lightiny](https://apps.apple.com/app/ateez-lightiny/id6443964628)
+- **이승윤**: [이승윤 응원봉](https://apps.apple.com/app/이승윤-응원봉/id6450698505)
+- **싸이커스**: [Xikers Official Light Stick](https://apps.apple.com/app/xikers-official-light-stick/id6479165774)
+- **트리플에스**: [TripleS Official Light Stick](https://apps.apple.com/app/triples-official-light-stick/id6503432587)
+- **KT 위즈**: [KT Beatbat](https://apps.apple.com/app/kt-beatbat/id6813175800)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📬 Contact
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Email**: [stay@foolishmind.dev](mailto:stay@foolishmind.dev)
+- **Website**: [https://foolishmind.dev](https://foolishmind.dev)
