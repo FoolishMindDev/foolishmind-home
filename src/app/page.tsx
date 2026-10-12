@@ -16,6 +16,29 @@ export default function Home() {
         <section className="flex flex-col gap-8">
           <h2 className="text-xl sm:text-3xl font-bold">앱/서비스 개발</h2>
           <section className="flex flex-col gap-2">
+            <h3 className="text-xl sm:text-2xl font-bold">프로덕트</h3>
+            <p className="text-sm sm:text-base">
+              직접 기획하고 개발하여 운영 중인 프로덕트
+            </p>
+            <ul className="list-disc list-inside text-sm sm:text-base space-y-4">
+              <li className="flex items-center gap-4">
+                <Image src="/habitfund.webp" alt="Habit Fund" width={60} height={60} />
+                <div>
+                  HabitFund: <a href="https://apps.apple.com/app/habit-fund/id6740895553" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">Habit Fund</a> - 습관과 루틴을 형성하고 가치를 쌓아가는 자기계발 앱
+                </div>
+              </li>
+              <li className="flex items-center gap-4">
+                <div className="w-[60px] h-[60px] flex items-center justify-center">
+                  <Image src="/weneeddance.png" alt="WeNeed.Dance" width={60} height={25} className="dark:hidden object-contain" />
+                  <Image src="/weneeddance_white.png" alt="WeNeed.Dance" width={60} height={25} className="hidden dark:block object-contain" />
+                </div>
+                <div>
+                  WeNeed.Dance: <a href="https://weneed.dance" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">WeNeed.Dance</a> - 글로벌/로컬 댄스 이벤트 플랫폼 서비스
+                </div>
+              </li>
+            </ul>
+          </section>
+          <section className="flex flex-col gap-2">
             <h3 className="text-xl sm:text-2xl font-bold">응원봉</h3>
             <p className="text-sm sm:text-base">
               블루투스를 기반으로 아이돌 응원봉을 제어하는 앱
