@@ -92,6 +92,12 @@ export default function Home() {
                   KT Beatbat: <a href="https://apps.apple.com/app/kt-beatbat/id6813175800" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">KT Beatbat</a>
                 </div>
               </li>
+              <li className="flex items-center gap-4">
+                <Image src="/hrtzwav.jpg" alt="hrtz.wav LIGHT STICK" width={60} height={60} />
+                <div>
+                  hrtz.wav: <a href="https://apps.apple.com/us/app/hrtz-wav-light-stick/id6822222198" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">hrtz.wav LIGHT STICK</a>
+                </div>
+              </li>
             </ul>
           </section>
         </section>
